@@ -6,12 +6,10 @@ A synthesizable, dual-clock FIFO for transferring data between independent write
 
 ```text
 rtl/async_fifo.v         Parameterized synthesizable FIFO
- tb/async_fifo_tb.sv      Self-checking SystemVerilog testbench
+tb/async_fifo_tb.sv      Self-checking SystemVerilog testbench
 Makefile                 Build and simulation commands
 .github/workflows/ci.yml Automated simulation on pushes and pull requests
 ```
-
-The extra leading space on the testbench path is for readability only; the actual path is `tb/async_fifo_tb.sv`.
 
 ## Tools used
 
@@ -61,7 +59,7 @@ If you prefer a graphical waveform viewer, install GTKWave too (`sudo apt instal
 
 ### 2. Get the project source
 
-This repository is private by default. To clone it, install GitHub CLI (`gh`), authenticate with an account that can access the repository, and run:
+This repository is private by default. To clone it, install GitHub CLI from [cli.github.com](https://cli.github.com/manual/installation), authenticate with an account that can access the repository, and run:
 
 ```sh
 gh auth login
