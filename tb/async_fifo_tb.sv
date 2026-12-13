@@ -85,6 +85,9 @@ module async_fifo_tb;
 
     integer i;
     initial begin
+        $dumpfile("build/async_fifo.vcd");
+        $dumpvars(0, async_fifo_tb);
+
         #37 rst_n = 1'b1;
         repeat (6) @(posedge write_clk);
         repeat (3) @(posedge read_clk);
